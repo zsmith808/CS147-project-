@@ -53,3 +53,6 @@ bids_data
 
 # LM
 wikitext-103-raw*
+
+# Local experiment checkpoints (kept on the VM / locally, not in git)
+results/**/*.ckpt
