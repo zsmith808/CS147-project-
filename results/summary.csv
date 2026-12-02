@@ -1,0 +1,2 @@
+experiment,model,epochs,best_epoch,val_CER,test_CER,val_IER,val_DER,val_SER,test_IER,test_DER,test_SER,notes
+baseline,TDSConvCTC (repo default),40,35,22.57,24.90,6.69,2.13,13.76,6.12,2.40,16.38,greedy decoding; single_user split; T4; 2026-11-30
